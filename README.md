@@ -10,4 +10,6 @@ Infrastructure, local Kubernetes setup, and GitOps (ArgoCD) documentation for th
 - **Proof of Concept (ArgoCD Setup):**
   - [Ukrainian](doc/POC.md)
   - [English](doc/POC.en.md)
-- **MVP (GitOps Auto-Sync):** *(coming next)*
+- **MVP (ArgoCD GitOps Deployment):**
+  - [Ukrainian](doc/MVP.md)
+  - [English](doc/MVP.en.md)
